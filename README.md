@@ -31,6 +31,16 @@ These patches change how the engine is controlled. They are provided as-is, with
 ECU can leave the car undrivable, and changes to engine calibration may affect emissions compliance and
 roadworthiness where you live. You flash at your own risk.
 
+## License
+
+The patches and documentation in this repository are licensed under
+[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) (see [LICENSE](LICENSE)): you may share and
+adapt them, including commercially, as long as you credit the author and release adapted versions under
+the same licence.
+
+Each XDF also stores the stock calibration bytes it replaces, so a patch can be reverted. Those stock
+values belong to their original rights holders (Siemens/BMW) and are not covered by this licence.
+
 ---
 
 Designed and built in Poland by [Michał Jaskólski](https://emdzej.pl)
